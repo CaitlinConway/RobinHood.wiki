@@ -1,5 +1,17 @@
 # Wireframes
 
-[Landing Page](https://drive.google.com/file/d/1uyhcwaCf6fdPQyGn2P5BUop1f-e9YpNK/view?usp=sharing)
+### The landing page when a user first reaches the website. It is largely modeled after the live site, with variations to positioning, fonts, and size.
 
-![Home Page](https://drive.google.com/file/d/1uyhcwaCf6fdPQyGn2P5BUop1f-e9YpNK/view?usp=sharing)
+![Home Page](images/Homepage.png)
+
+### The next page in the web-flow is user authentication. It draws heavily upon the structure from the live site, with variations to font and sizing.
+
+![Home Page](images/Login.png)
+
+### After a user has entered valid credentials, they are redirected to the dashboard. This wireframe outlines the general structure, with widget locations shown. Variations include font type and size, component positioning, and content.
+
+![Home Page](images/Dashboard.png)
+
+### Each product has an individual page as outlined in this example. Variations include font type and size, component positioning, and content.
+
+![Home Page](images/Stock-Details.png)
