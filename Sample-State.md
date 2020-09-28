@@ -1,7 +1,5 @@
 # Sample State
 
-{ authentication: { id: 1, email: demo@user.io, watchListId: 3}, portfolio:{AAPL: 3, TSLA: 5, MSFT: 2} }
-
 {
  - Entities: {
       - users: {
@@ -16,8 +14,18 @@
       - portfolio: {
           ```
           1: {
-              AAPL: 3, 
-              TSLA: 5, 
-              MSFT: 2
+              AAPL: {
+                shares: 3, 
+                currentPrice: 113.45
               }
+              TSLA: {
+                shares: 5, 
+                currentPrice: 417.49
+              }
+              MSFT: {
+                shares: 2, 
+                currentPrice: 208.96
+              }
+         }
           ```
+}
