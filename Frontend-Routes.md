@@ -1,5 +1,3 @@
-# Frontend Routes
-
 The components will be organized as such: 
  - Root
     - BrowserRouter
