@@ -14,6 +14,16 @@
 - POST api/stocks
   - creates a review
 - PUT api/stocks/:stockId
-  - edits a review based on wildcard ID
+  - edits a review based on wildcard stockID
 - DELETE api/stocks/:stockId
-  - deletes a review based on wildcard ID
+  - deletes a review based on wildcard stockID
+
+### Watchlist
+- GET api/watchlist/:userID
+  - returns a watchlist based on wildcard userId
+
+### Trades
+- GET api/trades
+  - returns all trades
+- GET api/trades/:tradeId
+  - returns a trade based on wildcard tradeId
