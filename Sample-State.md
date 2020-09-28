@@ -18,5 +18,6 @@
           1: {
               AAPL: 3, 
               TSLA: 5, 
-              MSFT: 2}
+              MSFT: 2
+              }
           ```
