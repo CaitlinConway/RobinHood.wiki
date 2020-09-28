@@ -1,1 +1,3 @@
 # Schema
+
+https://drawsql.app/app-academy-6/diagrams/robinhood#
