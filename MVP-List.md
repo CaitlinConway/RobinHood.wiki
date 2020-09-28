@@ -1,5 +1,3 @@
-# MVP List
-
 ## Hosting on Heroku 9/28/20
 
 ## New account creation, login, logout and demo login (9/29/20, 1 day)
