@@ -2,7 +2,7 @@
 
 ### The landing page when a user first reaches the website. It is largely modeled after the live site, with variations to positioning, fonts, and size.
 
-![Landing Page](/images/Homepage.png)
+![Homepage](https://user-images.githubusercontent.com/65473402/94383467-0113e280-00f5-11eb-96d9-5fd3d0d70f85.png)
 
 ### The next page in the web-flow is user authentication. It draws heavily upon the structure from the live site, with variations to font and sizing.
 
