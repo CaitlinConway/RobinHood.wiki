@@ -2,8 +2,6 @@
 
 * [MVP List](https://github.com/CaitlinConway/RobinHood/wiki/MVP-List)
 
-<br>
-
 * [Back-End Routes](https://github.com/CaitlinConway/RobinHood/wiki/Backend-Routes)
 <br>
 * [Front-End Routes](https://github.com/CaitlinConway/RobinHood/wiki/Frontend-Routes)
