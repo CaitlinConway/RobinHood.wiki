@@ -1,17 +1,19 @@
-## Hosting on Heroku 9/28/20
+## Hosting on Heroku
 
-## New account creation, login, logout and demo login (9/29/20, 1 day)
+## New account creation, login, logout and demo login
 - Users can create a new account with the ability to sign up, sign in, and/or sign out on each page.
 - There is an available 'log in as demo user' feature to explore the site functionality
 
-## Dashboard & Portfolio (9/30/20, 2 days)
-- Users can see the stocks contained in their own portfolio on their homepage once logged in.
+## Game Request CRUD
+- Users can create and delete game requests from existing libraries
 
-## Asset/Stock Detail (10/2/20, 2 days)
-- Each stock will show the price history over time and current price.
+## Game Browse/Search
+- Users will be able to browse for games by system or search for game by name
 
-## Watchlist (10/3/20, 1 day)
-- Users can add and delete stocks from a watchlist which will display the current prices for all stocks contained in that list.
+## Ratings
+- Users can review games and see reviews other users have left for that game.
 
-## Asset/Stock Search (10/4/20, 1 day)
-- Users can search for a stock by name or ticker.
+## Bonus Features 
+- Library database CRUD where users can add their own games
+- location sorting via map feature
+- messaging between users
