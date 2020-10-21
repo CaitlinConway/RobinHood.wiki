@@ -1,3 +1,3 @@
 # Schema
 
-https://drawsql.app/app-academy-6/diagrams/robinhood#
+![](https://github.com/CaitlinConway/RobinHood/blob/master/group_flask_starter/client/src/images/DB_Schema.png)
