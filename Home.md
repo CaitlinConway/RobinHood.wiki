@@ -10,7 +10,7 @@
 
 * [Front-End Routes](https://github.com/CaitlinConway/RobinHood/wiki/Frontend-Routes)
 
-* [Schema](https://drawsql.app/app-academy-6/diagrams/robinhood#)
+* [Schema](https://github.com/CaitlinConway/RobinHood/wiki/Schema)
 
 * [Sample State](https://github.com/CaitlinConway/RobinHood/wiki/Sample-State)
 
