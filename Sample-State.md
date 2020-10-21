@@ -1,31 +1,45 @@
 # Sample State
 
 {
- - Entities: {
-      - users: {
-          ```
-          1: {
-             id: 1,
-             email: "demo@demouser.com",
-             userName: "DemoUser",
-             watchListId: 3
-             }
-          ```
-      - portfolio: {
-          ```
-          1: {
-              AAPL: {
-                shares: 3, 
-                currentPrice: 113.45
-              }
-              TSLA: {
-                shares: 5, 
-                currentPrice: 417.49
-              }
-              MSFT: {
-                shares: 2, 
-                currentPrice: 208.96
-              }
-         }
-          ```
+
+    auth: {
+        id: 1,
+        email: "guest@guest.com",
+        balance: "86984.21",
+        firstName: "Bob",
+        lastName: "Smith"
+        watchListId: 1
+    }
+
+    stock: {
+
+          owned: [
+            {AAPL: 5.2},
+            {AMZN: 1.0}
+          ],
+
+          watchlist: {
+              tickers: [
+                  "AAPL",
+                  "AMZN",
+                  "BABA",
+                  "TSLA",
+                  "MSFT",
+                  "FB",
+                  "NFLX",
+                  "DIS"
+              ]
+          }
+
+          news: [
+            {
+               category: "business",
+               datetime: 1603311271,
+               headline: "Boston Dynamics' dog-like robot can recharge on its own and gains popularity in Covid era",
+               id: 5481385
+               image: "https://image.cnbcfm.com/...",
+               summary: 'One of the world's most ...
+            },
+            ...
+          ]
 }
